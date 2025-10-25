@@ -45,10 +45,6 @@ app.*.map.json
 /android/app/release
 
 # Flutter/Dart/Pub
-.dart_tool/
-.pub/
 build/
-.idea/
 .packages
 .flutter-plugins
-.flutter-plugins-dependencies
